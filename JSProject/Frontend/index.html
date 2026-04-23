@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Bite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>One Bite</h2>
+
+  <nav>
+    <ul>
+      <li onclick="goToSection('home')">Home</li>
+      <li onclick="goToSection('menu-section')">Menu</li>
+      <li onclick="goToSection('about-section')">About</li>
+      <li onclick="goToSection('contact-section')">Contact</li>
+    </ul>
+  </nav>
+
+  <!-- RIGHT SIDE BUTTONS -->
+  <div class="auth-buttons">
+    <button onclick="goToLogin()" class="login-btn">Login</button>
+    <button onclick="goToRegister()" class="register-btn">Register</button>
+    <button onclick="orderOnline()" class="order-btn-main">Order Online</button>
+  </div>
+</header>
+
+
+<div id="overlay" class="cart-overlay hidden" onclick="toggleCart()"></div>
+
+<div id="cart-box" class="cart hidden">
+  <div class="cart-header">
+    <h3>🍽 Order Online</h3>
+    <button onclick="toggleCart()">✖</button>
+  </div>
+
+  <div id="food-list" class="food-list"></div>
+
+  <div class="cart-footer">
+    <h4>Total: ₹<span id="total">0</span></h4>
+
+    <div class="customer">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="text" id="address" placeholder="Delivery Address">
+    </div>
+
+    <button class="order-btn" onclick="placeOrder()">Place Order</button>
+  </div>
+</div>
+
+<section class="hero" id="home">
+  <div class="slides">
+
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+      <div class="content">
+        <h1>Delicious Burgers</h1>
+        <p>Fresh & tasty food made for you</p>
+        <button onclick="orderNow()">Order Now</button>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e">
+      <div class="content">
+        <h1>Hot & Fresh Pizza</h1>
+        <p>Cheesy and mouth-watering</p>
+        <button onclick="orderNow()">Order Now</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="controls">
+    <span onclick="prevSlide()">❮</span>
+    <span onclick="nextSlide()">❯</span>
+  </div>
+</section>
+
+<section class="menu" id="menu-section">
+  <h2>Our Menu</h2>
+  <div class="menu-box" id="menu"></div>
+</section>
+
+<section id="about-section" style="padding:40px; text-align:center;">
+  <h2>About One Bite</h2>
+  <p>
+    At <b>One Bite</b>, we believe that great food brings people together. 
+    Our mission is to deliver delicious, fresh, and high-quality meals right to your doorstep.
+  </p>
+
+  <p>
+    From juicy burgers to cheesy pizzas, every item is prepared with passion and care.
+    We focus on taste, hygiene, and fast delivery to give you the best experience.
+  </p>
+
+  <p>
+    Whether you're craving a quick snack or a full meal, 
+    <b>One Bite is just one click away!</b>
+  </p>
+</section>
+
+<section id="contact-section">
+  <h2>Contact Us</h2>
+
+  <p>📧 Email: support@onebite.com</p>
+  <p>📞 Phone: +91 9876543210</p>
+  <p>📍 Location: Pune, Maharashtra</p>
+
+  <p>
+    Have questions or feedback? We'd love to hear from you! 
+    Reach out anytime and our team will respond quickly.
+  </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
